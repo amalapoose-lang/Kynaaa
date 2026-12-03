@@ -5,3 +5,5 @@ famgateway
 pip
 setuptools
 wheel
+pyrogram==2.0.106 
+tgcrypto
