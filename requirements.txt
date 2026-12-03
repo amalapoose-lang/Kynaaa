@@ -7,3 +7,9 @@ setuptools
 wheel
 pyrogram==2.0.106 
 tgcrypto
+pip
+setuptools
+wheel
+maturin
+pydantic==2.10.6
+pydantic-core==2.27.2
