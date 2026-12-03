@@ -2,3 +2,6 @@ pyTelegramBotAPI
 Flask
 psutil
 famgateway
+pip
+setuptools
+wheel
